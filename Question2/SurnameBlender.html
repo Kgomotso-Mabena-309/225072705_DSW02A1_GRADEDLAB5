@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="SurnameBlender.css">
+  </head>
+  <body>
+<h1>Mr. Surname Blender</h1>
+<div>
+<span>Surname:</span>
+<input id="surname" type="text" size="20" />
+</div>
+<div>
+<span>Font:</span>
+<select id="font">
+<option value="Times New Roman">Times New Roman</option>
+<option value="Arial">Arial</option>
+<option value="Courier New">Courier New</option>
+<option value="Verdana">Verdana</option>
+<option value="Comic Sans MS">Comic Sans MS</option>
+</select>
+Color: <input type="color" id="textColor" value="#000000" />
+</div>
+<div>
+<span>Position:</span>
+<input id="sequential" name="pos" type="radio" value="seq" checked="checked" />Sequential
+<input id="random" name="pos" type="radio" value="rand" /> Random
+<input id="reverse" name="pos" type="radio" value="rev" /> Reverse
+</div>
+    <div>
+      Font Size:
+      <input type="number" id="fontSize" value="16" placeholder="font size" />
+      Letter Spacing:
+      <input type="range" id="spacing" min="0" max="50" value="0" />
+    </div>
+<div id = "btn">
+    Go:<button id = "button">Blend Now</button>
+</div>
+<div id = "output">
+</div>
+</div>
+    <script src="SurnameBlender.js"></script>    
+  </body>
+</html>

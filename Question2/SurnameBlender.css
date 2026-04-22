@@ -1,0 +1,11 @@
+#output {
+  position: relative;
+  width: 500px;
+  height: 300px;
+  border: 1px solid #f96400;
+  margin-top: 20px;
+}
+#button {
+  background-color : green;
+}
+

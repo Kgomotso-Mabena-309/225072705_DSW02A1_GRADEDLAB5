@@ -1,0 +1,39 @@
+#guess-ui {
+  text-align: center;
+  align-items: center;
+}
+#car-info {
+  text-align: center;
+  margin-top: 10px;
+  border: 1px solid black;
+  padding: 10px;
+  align-items: center;
+}
+#car-img {
+  width: 300px;
+  height: auto;
+  margin-top: 10px;
+}
+.hidden {
+  display: none;
+}
+h1 {
+  text-align: center;
+  padding: 10px;
+  border: 1px solid black;
+}
+#subtitle {
+  text-align: center;
+  padding: 10px;
+  border: 1px solid black;
+}
+#make-list {
+  text-align: center;
+  align-items: center;
+}
+#guess-btn {
+  align-items: center;
+}
+#stats {
+  text-align: center;
+}
